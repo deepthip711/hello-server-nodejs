@@ -1,6 +1,6 @@
 # 🚀 Hello Server – Node.js Application
 
-🔗 **Live Demo:** http://localhost:5000/
+🔗 Live Demo: This project runs locally on http://localhost:5000/ after starting the server
 
 ---
 
